@@ -28,6 +28,7 @@ llista_a.extend(llista_b)
 llista_a.remove(1)
 element_eliminat = llista_a.pop(3)
 print(f"L'element eliminat és: {element_eliminat}")
+llista_b.clear()
 
 # Exercici 3: Slicing i eliminació amb del
 # Crea una llista amb els nombres de l'1 al 10.
