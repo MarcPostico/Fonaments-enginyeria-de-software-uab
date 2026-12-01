@@ -26,16 +26,37 @@ def mitjana(numeros):
 # Exercici 4: Suma amb *args
 # Crea una funció sumar_tot(*args) que retorni la suma de tots els números rebuts.
 # Prova-la amb 2, 5 i 10 arguments.
-a
+def sumar_tot(*args):
+    return sum(args)
+
 
 # Exercici 5: Taula de multiplicar
 # Crea una funció taula_multiplicar(numero, limit=10) que imprimeixi la taula de multiplicar
 # del número fins al límit indicat, fent servir range().
+def taula_multiplicar(numero, limit=10):
+    for n in range(1, limit + 1):
+        print(f"{numero} x {n} = {numero * n}")
 
 # Exercici 6: Informació amb **kwargs
 # Crea una funció mostrar_perfil(**kwargs) que imprimeixi cada parella clau: valor.
 # Crida-la amb les dades d'un estudiant (nom, edat, grau).
+def mostrar_perfil(**kwargs):
+    for clau, valor in kwargs.items():
+        print(f"{clau}: {valor}")
 
 # Exercici 7: Reconvertir exercicis anteriors
 # Torna a l'exercici del factorial (while) i del màxim d'una llista (for)
 # i converteix-los en funcions que retornin el resultat.
+def factorial(n):
+    resultat = 1
+    while n > 1:
+        resultat *= n
+        n -= 1
+    return resultat
+
+def maxim_llista(numeros):
+    maxim = numeros[0]
+    for numero in numeros:
+        if numero > maxim:
+            maxim = numero
+    return maxim
