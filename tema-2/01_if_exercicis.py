@@ -1,5 +1,5 @@
 ###
-# EXERCICIS hola
+# EXERCICIS 
 ###
 
 # Exercici 1: Qualitat del senyal Wi-Fi

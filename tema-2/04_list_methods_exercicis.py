@@ -51,6 +51,7 @@ comptador = llista.count(2)
 print(7 in llista)
 print(f"El nombre 2 apareix {comptador} vegades.")
 
+
 # Exercici 5: Còpia i referència
 # Crea una llista anomenada original amb els nombres [1, 2, 3].
 # Crea'n una còpia anomenada copia_1 fent servir slicing.
