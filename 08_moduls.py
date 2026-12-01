@@ -1,3 +1,4 @@
+
 ###
 # EXERCICIS (mòduls)
 # Resol cada exercici en aquest fitxer amb els mòduls auxiliars facilitats.
@@ -41,4 +42,3 @@ dades = {"T1": [20.0, 22.0], "T2": [18.0], "T3": []}
 # Afegeix una funció main() que mostri aquests dos informes.
 # Protegeix TOTES les demostracions del fitxer amb __name__ == '__main__'.
 # En importar el fitxer no s'ha de mostrar cap sortida.
-# TODO: reorganitza les demostracions dels exercicis 1–3 dins de main().
